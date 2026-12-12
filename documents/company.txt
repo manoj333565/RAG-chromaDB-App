@@ -1,0 +1,13 @@
+Ashok IT is a software development company.
+
+The company provides JAVA,Python,React,Angular and generative AI development services.
+
+The company working hours are monday to friday from 9 AM to 6 PM.
+
+Employee recieve 20 paid leaves every year.
+
+The company provides health insurance to all full-time employee.
+
+The notice period for employee is 30 days.
+
+The comoany has offices in Hydrabad and Banalore.
